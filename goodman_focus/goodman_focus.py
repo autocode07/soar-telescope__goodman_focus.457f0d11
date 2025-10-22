@@ -364,7 +364,8 @@ class GoodmanFocus(object):
 
     @property
     def fwhm(self):
-        return self._fwhm
+        """TODO: Implement this function"""
+        pass
 
     @fwhm.setter
     def fwhm(self, value):
